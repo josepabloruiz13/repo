@@ -27,5 +27,10 @@ Lunes, miércoles y viernes a las 12:00 m. en Facebook + Instagram. Marcar `[x]`
 - [x] Mié 9: SwiftGo · Carrusel (4) presentación: cobra sin perseguir (recordatorios y mora), portal y enlace de pago con tu marca, cobro automático, planes desde USD 8 al mes
 - [x] Vie 11: SwiftRent · Imagen: renta, cobra y controla tu negocio de alquiler desde una sola app; US$3 por usuario al mes; 30 días gratis, sin tarjeta
 
+## Semana 6 (14–18 dic 2026) · temas propuestos el 3 dic con la rotación
+- [x] Lun 14: SwiftMart · Carrusel (3) restaurantes: menú QR en la mesa, happy hour y menú del día (incluso después de medianoche), propinas y 10 % de servicio con reporte
+- [x] Mié 16: SwiftPOS · Imagen "Cobra con tarjeta en tu local": US$10 al mes, 4,16 % por transacción, US$0,50 por transferencia a cualquier banco, sin más costos
+- [x] Vie 18: SwiftMove · Reel 17 s: repartidores propios, app SwiftMove Comercio, despacho en mapa (panel web), enlace de seguimiento, cobros en colones y dólares; US$3 por usuario al mes; 30 días gratis, sin tarjeta
+
 ## Semanas siguientes
 Rotación (decidida por José Pablo el 26 nov 2026): lunes SwiftMart; miércoles un producto de cobro con tarjeta (SwiftGo, POS, SwiftClick o SwiftCheckout, rotando); viernes SwiftRent o SwiftMove (alternando). Proponer temas con la base de conocimiento, sin repetir. Ojo con el cierre de cada producto (ver AUTOMATIZACION.md).
