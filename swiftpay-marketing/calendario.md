@@ -42,5 +42,10 @@ Lunes, miércoles y viernes a las 12:00 m. en Facebook + Instagram. Marcar `[x]`
 - [x] Mié 30: SwiftCheckout · Reel 17 s: botón de pago en tu web o app (.NET o APIs), Visa/Mastercard/Amex en colones o dólares, 3D Secure, preautorizaciones, capturas y anulaciones con respuesta inmediata; US$1 por día de uso, 4,16 % por transacción, US$0,50 por transferencia
 - [x] Vie 1 ene: SwiftMove · Imagen "Tus entregas, todas en orden": app SwiftMove Comercio, app SwiftMove Cliente, panel web (pedidos, despacho en mapa, reportes); US$3 por usuario al mes; 30 días gratis, sin tarjeta
 
+## Semana 9 (4–8 ene 2027) · temas propuestos el 24 dic con la rotación
+- [ ] Lun 4: SwiftMart Restaurante · Carrusel (3) cocina: comandas por tiempos (entrada, plato fuerte, postre) con impresión, pantalla de cocina (Pendiente, En preparación, Lista, Entregada), alertas de demora, modificadores con extras que se suman solos, anulaciones con motivo y PIN de supervisor
+- [ ] Mié 6: SwiftGo · Reel 17 s "¿Cobras cuotas cada mes?": colegios, gimnasios y condominios; recordatorios antes y después del vencimiento; mora por porcentaje o monto fijo con días de gracia; el cliente paga sin usuario ni contraseña en el portal con tu marca; planes desde USD 8 al mes, cobro automático a tarjeta desde el plan Profesional
+- [ ] Vie 8: SwiftRent · Imagen "Tus clientes reservan y pagan en la app": app para el personal, app para clientes (reservan y pagan con tarjeta, procesado por SwiftPay), una sola cuenta para todas las empresas de alquiler afiliadas; US$3 por usuario al mes; 30 días gratis, sin tarjeta
+
 ## Semanas siguientes
 Rotación (decidida por José Pablo el 26 nov 2026): lunes SwiftMart; miércoles un producto de cobro con tarjeta (SwiftGo, POS, SwiftClick o SwiftCheckout, rotando); viernes SwiftRent o SwiftMove (alternando). Proponer temas con la base de conocimiento, sin repetir. Ojo con el cierre de cada producto (ver AUTOMATIZACION.md).
