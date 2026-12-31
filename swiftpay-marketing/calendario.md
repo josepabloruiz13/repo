@@ -47,5 +47,10 @@ Lunes, miércoles y viernes a las 12:00 m. en Facebook + Instagram. Marcar `[x]`
 - [x] Mié 6: SwiftGo · Reel 17 s "¿Cobras cuotas cada mes?": colegios, gimnasios y condominios; recordatorios antes y después del vencimiento; mora por porcentaje o monto fijo con días de gracia; el cliente paga sin usuario ni contraseña en el portal con tu marca; planes desde USD 8 al mes, cobro automático a tarjeta desde el plan Profesional
 - [x] Vie 8: SwiftRent · Imagen "Tus clientes reservan y pagan en la app": app para el personal, app para clientes (reservan y pagan con tarjeta, procesado por SwiftPay), una sola cuenta para todas las empresas de alquiler afiliadas; US$3 por usuario al mes; 30 días gratis, sin tarjeta
 
+## Semana 10 (11–15 ene 2027) · temas propuestos el 31 dic con la rotación
+- [ ] Lun 11: SwiftMart · Carrusel (3) "Tu punto de venta, en tu celular": una sola app en celular o tablet, sin equipos caros ni instalaciones (App Store y Google Play); impresoras de recibos configurables con el logo del negocio; guías de uso dentro del portal y de la app; versiones Comercio, Supermercado y Restaurante
+- [ ] Mié 13: SwiftPOS · Reel 16 s "¿Quieres cobrar con tarjeta en tu local?": afiliación en línea en 5 pasos (productos, datos personales, datos del comercio, datos bancarios y documentos); requisitos de persona física y jurídica; aprobación en 5 días hábiles; US$10 al mes, 4,16 % por transacción, US$0,50 por transferencia, sin más costos
+- [ ] Vie 15: SwiftMove · Imagen "Paga solo por tu equipo": US$3 por usuario al mes, cada usuario con su acceso, agrega o quita usuarios y cancela cuando quieras, se activa de inmediato al registrarte (sin aprobación); 30 días gratis, sin tarjeta
+
 ## Semanas siguientes
 Rotación (decidida por José Pablo el 26 nov 2026): lunes SwiftMart; miércoles un producto de cobro con tarjeta (SwiftGo, POS, SwiftClick o SwiftCheckout, rotando); viernes SwiftRent o SwiftMove (alternando). Proponer temas con la base de conocimiento, sin repetir. Ojo con el cierre de cada producto (ver AUTOMATIZACION.md).
